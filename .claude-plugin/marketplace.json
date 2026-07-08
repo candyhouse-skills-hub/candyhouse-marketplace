@@ -1,0 +1,17 @@
+{
+  "name": "candyhouse-marketplace",
+  "description": "Candyhouse's Claude Code plugin marketplace.",
+  "owner": {
+    "name": "arkey"
+  },
+  "plugins": [
+    {
+      "name": "auto-man",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/candyhouse-skills-hub/auto-man.git"
+      },
+      "description": "Zero-human-intervention delivery loop for tasks with machine-checkable success criteria: instantiate deterministic verify + hooks + /goal condition into an isolated workspace, run supervised then hands-off, verify with evidence not self-report."
+    }
+  ]
+}
